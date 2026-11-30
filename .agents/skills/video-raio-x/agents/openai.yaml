@@ -1,0 +1,4 @@
+interface:
+  display_name: "Raio-X de Vídeo"
+  short_description: "Destrincha falas, edição e cenas com capturas âncoras"
+  default_prompt: "Use $video-raio-x para destrinchar este vídeo e mostrar o início e o fim de todas as cenas."

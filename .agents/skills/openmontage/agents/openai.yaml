@@ -1,0 +1,4 @@
+interface:
+  display_name: "OpenMontage"
+  short_description: "Produção de vídeos com o OpenMontage local"
+  default_prompt: "Use $openmontage para consultar os recursos disponíveis e preparar meu vídeo."
