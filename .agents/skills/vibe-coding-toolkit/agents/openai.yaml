@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vibe Coding Toolkit — Codex"
+  short_description: "Planos, revisão e qualidade de código no Codex"
+  default_prompt: "Use $vibe-coding-toolkit para aplicar o fluxo adequado ao meu pedido neste projeto."

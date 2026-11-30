@@ -1,0 +1,25 @@
+# Contexto do projeto
+
+## Stack e comandos
+
+Preencher com a stack e os comandos comprovados no projeto; remover este texto
+antes de adotar o arquivo. Registrar instalação, lint, tipos, testes, build e
+execução somente quando existirem.
+
+## Convenções úteis
+
+Documentar padrões locais não óbvios, fronteiras de módulos e decisões que
+mudam a implementação. Preferir instruções curtas e referências pertinentes.
+
+## Fluxo do Vibe Coding Toolkit
+
+Para planejamento, revisão e qualidade, use a skill vibe-coding-toolkit quando
+esses fluxos fizerem parte do pedido. Verifique resultados com evidência atual.
+Quando o usuário solicitar subagentes, distribua tarefas por arquivos e
+pré-requisitos e evite escritas simultâneas no mesmo arquivo.
+
+## Memória
+
+Se docs/agent-memory/ existir, leia INSTRUCTIONS.md e MEMORY.md no início do
+trabalho e consulte apenas as notas relevantes. Preserve fatos úteis e confirme
+migrações lendo o destino antes de remover a origem.
