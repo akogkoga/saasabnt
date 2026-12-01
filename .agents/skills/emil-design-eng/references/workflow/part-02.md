@@ -164,7 +164,7 @@ When multiple elements enter together, stagger their appearance. Each element an
 }
 ```
 
-Keep stagger delays short (30–80ms between items) and keep the interface operable during the entrance. For group entrances, see [choreography](references/choreograph.md).
+Keep stagger delays short (30–80ms between items) and keep the interface operable during the entrance. For group entrances, see [choreography](../choreograph.md).
 
 ## Debugging Animations
 
@@ -203,4 +203,4 @@ When reviewing UI code, check for:
 | Keyframes on rapidly-triggered element     | Use CSS transitions for interruptibility                         |
 | Motion `x`/`y` props under load (pre-14.2) | Upgrade to 14.2+, or use `transform: "translateX()"`             |
 | Same enter/exit transition speed           | Make exit faster than enter (e.g., enter 250ms, exit 200ms)      |
-| Related elements enter as a group          | Test a short stagger if it clarifies the sequence. See [choreography](references/choreograph.md). |
+| Related elements enter as a group          | Test a short stagger if it clarifies the sequence. See [choreography](../choreograph.md). |
